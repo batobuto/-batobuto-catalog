@@ -75,5 +75,5 @@ if(document.querySelector("#record")||document.querySelector("#cards"))init().ca
 // Privacy notice and production-only analytics. Never send telemetry from local previews.
 const footer=document.querySelector("footer");if(footer&&!footer.querySelector("[data-privacy-link]")){const privacy=el("a","Privacy");privacy.setAttribute("data-privacy-link","");privacy.href=new URL("privacy.html",root).href;const line=el("div");line.append(privacy);footer.append(line);}
 if(location.protocol==="https:"&&location.hostname==="batobuto.com"){
-  const beacon=document.createElement("script");beacon.type="module";beacon.src="https://static.cloudflareinsights.com/beacon.min.js?token=c83f788e7cbf4a03a2bfdfc570e5a355&spa=false";document.head.append(beacon);
+  const beacon=document.createElement("script");beacon.type="module";beacon.src="https://static.cloudflareinsights.com/beacon.min.js";beacon.setAttribute("data-cf-beacon",JSON.stringify({token:"c83f788e7cbf4a03a2bfdfc570e5a355",spa:false}));document.head.append(beacon);
 }
