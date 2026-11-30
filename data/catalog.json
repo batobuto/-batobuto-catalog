@@ -1,0 +1,261 @@
+{
+  "specimens": [
+    {
+      "id": "F-0001",
+      "slug": "tilly",
+      "name": "Tilly",
+      "scientificName": "Trilobita",
+      "category": "Fossil",
+      "age": "~450–500 Ma",
+      "formation": null,
+      "locality": null,
+      "acquired": "2022",
+      "source": "Smithsonian Gift Shop",
+      "notes": "The first specimen in the collection.",
+      "batch": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/mh2rm6o3/image/upload/v1782504642/001_Tilly_Back_Top_View_z1mt2s.jpg",
+          "alt": "Tilly — specimen view"
+        },
+        {
+          "url": "https://res.cloudinary.com/mh2rm6o3/image/upload/v1782504642/001_Tilly_Side_View_ntpbgx.jpg",
+          "alt": "Tilly — side view"
+        }
+      ],
+      "tags": [
+        "Trilobite"
+      ]
+    },
+    {
+      "id": "F-0002",
+      "slug": "zip",
+      "name": "Zip",
+      "scientificName": "Diplomystus dentatus",
+      "category": "Fossil",
+      "age": "Eocene (~50 Ma)",
+      "formation": "Green River Formation",
+      "locality": "Fossil Lake, Kemmerer, Wyoming",
+      "acquired": null,
+      "source": null,
+      "notes": null,
+      "batch": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/mh2rm6o3/image/upload/v1782533169/002_Zip_01_yng9ig.jpg",
+          "alt": "Zip — specimen view"
+        }
+      ],
+      "tags": [
+        "Fish"
+      ]
+    },
+    {
+      "id": "F-0003",
+      "slug": "slip",
+      "name": "Slip",
+      "scientificName": "Knightia eocaena",
+      "category": "Fossil",
+      "age": "Eocene (~50 Ma)",
+      "formation": "Green River Formation",
+      "locality": "Fossil Lake, Kemmerer, Wyoming",
+      "acquired": null,
+      "source": null,
+      "notes": null,
+      "batch": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/mh2rm6o3/image/upload/v1782533167/003_Slip_01_m3jjxv.jpg",
+          "alt": "Slip — specimen view"
+        }
+      ],
+      "tags": [
+        "Fish"
+      ]
+    },
+    {
+      "id": "F-0004",
+      "slug": "tiny",
+      "name": "Tiny 1 & Tiny 2",
+      "scientificName": null,
+      "category": "Fossil",
+      "age": "Mesozoic",
+      "formation": null,
+      "locality": null,
+      "acquired": null,
+      "source": null,
+      "notes": "Split halves of one specimen.",
+      "batch": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/mh2rm6o3/image/upload/v1782533167/004_Tiny1n2_01_zamcoh.jpg",
+          "alt": "Tiny 1 & Tiny 2 — specimen view"
+        }
+      ],
+      "tags": [
+        "Ammonite"
+      ]
+    },
+    {
+      "id": "F-0005",
+      "slug": "stitch",
+      "name": "Stitch",
+      "scientificName": null,
+      "category": "Fossil",
+      "age": "Mesozoic",
+      "formation": null,
+      "locality": null,
+      "acquired": null,
+      "source": null,
+      "notes": "Whole, polished specimen.",
+      "batch": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/mh2rm6o3/image/upload/v1782533168/005_Stitch_01_vrbxnn.jpg",
+          "alt": "Stitch — specimen view"
+        }
+      ],
+      "tags": [
+        "Ammonite"
+      ]
+    },
+    {
+      "id": "F-0006",
+      "slug": "megalodon",
+      "name": "Megalodon Tooth",
+      "scientificName": "Otodus megalodon",
+      "category": "Fossil",
+      "age": "Miocene",
+      "formation": "Hawthorn Formation",
+      "locality": "River, South Carolina",
+      "acquired": null,
+      "source": null,
+      "notes": null,
+      "batch": null,
+      "images": [],
+      "tags": [
+        "Shark Tooth"
+      ]
+    },
+    {
+      "id": "F-0007",
+      "slug": "petrified-wood-round",
+      "name": "Petrified Wood Round",
+      "scientificName": null,
+      "category": "Fossil",
+      "age": "Late Cretaceous (~70 Ma)",
+      "formation": null,
+      "locality": "Tarkio, Texas",
+      "acquired": null,
+      "source": null,
+      "notes": "Locality transcribed from original record; verification pending.",
+      "batch": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/mh2rm6o3/image/upload/v1782533168/007_PetWoodRnd_01_wj3msf.jpg",
+          "alt": "Petrified Wood Round — specimen view"
+        }
+      ],
+      "tags": [
+        "Petrified Wood"
+      ]
+    },
+    {
+      "id": "F-0008",
+      "slug": "shipworm-wood",
+      "name": "Shipworm-Bored Wood",
+      "scientificName": "Teredolites longissimus",
+      "category": "Fossil",
+      "age": "Eocene (~52 Ma)",
+      "formation": "London Clay Formation",
+      "locality": "Isle of Sheppey, Kent, England",
+      "acquired": null,
+      "source": null,
+      "notes": null,
+      "batch": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/mh2rm6o3/image/upload/v1782533168/008_PetWoodWrm_01_qbat7k.jpg",
+          "alt": "Shipworm-Bored Wood — specimen view"
+        }
+      ],
+      "tags": [
+        "Petrified Wood"
+      ]
+    },
+    {
+      "id": "F-0009",
+      "slug": "wood-turtle",
+      "name": "Polished Wood Turtle",
+      "scientificName": "Sycamore",
+      "category": "Fossil",
+      "age": null,
+      "formation": null,
+      "locality": "Nevada",
+      "acquired": null,
+      "source": null,
+      "notes": null,
+      "batch": null,
+      "images": [],
+      "tags": [
+        "Petrified Wood"
+      ]
+    },
+    {
+      "id": "F-0010",
+      "slug": "perisphinctes",
+      "name": "Perisphinctes Ammonite",
+      "scientificName": "Perisphinctes sp.",
+      "category": "Fossil",
+      "age": "Jurassic",
+      "formation": null,
+      "locality": "France",
+      "acquired": null,
+      "source": null,
+      "notes": null,
+      "batch": null,
+      "images": [],
+      "tags": [
+        "Ammonite"
+      ]
+    },
+    {
+      "id": "F-0011",
+      "slug": "cleoniceras",
+      "name": "Cleoniceras Ammonite",
+      "scientificName": "Cleoniceras sp.",
+      "category": "Fossil",
+      "age": "Albian (~110 Ma)",
+      "formation": null,
+      "locality": "Ambatolafia, Mahajanga Province, Madagascar",
+      "acquired": null,
+      "source": null,
+      "notes": null,
+      "batch": null,
+      "images": [],
+      "tags": [
+        "Ammonite"
+      ]
+    },
+    {
+      "id": "F-0012",
+      "slug": "cleoniceras-polished",
+      "name": "Polished Cleoniceras",
+      "scientificName": "Cleoniceras sp.",
+      "category": "Fossil",
+      "age": "Albian (~110 Ma)",
+      "formation": null,
+      "locality": "Ambatolafia, Mahajanga Province, Madagascar",
+      "acquired": null,
+      "source": null,
+      "notes": "Polished to reveal inner chambers.",
+      "batch": null,
+      "images": [],
+      "tags": [
+        "Ammonite"
+      ]
+    }
+  ],
+  "updates": [],
+  "retired": []
+}
